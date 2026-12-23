@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "name": "test",
+    "maps": [
+        {
+            "name": "Move",
+            "id": "26cf3e11-b973-4697-80a5-79a419a9b03a",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "e0a1f06d-cbb8-48fb-91e8-360690e7abcf",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "Hold",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": []
+        }
+    ],
+    "controlSchemes": []
+}
